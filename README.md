@@ -1,8 +1,12 @@
-# Fixed-Centre Parity
+# Parity in Analytic Number Theory
+
+奇偶解析数论
 
 English | [简体中文](README_CN.md)
 
-**A proposed framework for studying what arithmetic information can distinguish primes from parity-obstructed alternatives at a fixed additive centre.**
+**An exploratory research programme on arithmetic parity, identifiability, and separation in analytic number theory.**
+
+The initial research focus is parity-sensitive arithmetic information at fixed additive centres.
 
 ## The question
 
